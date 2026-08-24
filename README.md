@@ -1,4 +1,4 @@
-# INTRO-TO-ML-MATSOC
+# Data-Centric Models for Behavior Analysis
 This contains the assignments, that I solved during the project.
 
 a. Assignment 1 includes NumPy usage.
