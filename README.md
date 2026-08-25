@@ -9,3 +9,4 @@ c. Assignment 2(b) includes KNN.
 
 d. Assignment 4 includes Decision Tree.
 
+e. final_credit_Card_pipeline.ipynb contains the final project work
